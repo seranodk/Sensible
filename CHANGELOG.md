@@ -2,6 +2,11 @@
 
 Versionsregel: `Sensible 0.x.x` – større rettelser/funktioner løfter første x, mindre rettelser løfter andet x.
 
+## Sensible 0.107
+- Hårde skud har et tyndt, blødt lysspor efter bolden i stedet for prikker. Afleveringer og løse bolde har stadig de små prikker.
+- Nettet buler ud, dér hvor bolden rammer, og svinger på plads igen. Jo hårdere skud, jo større bule.
+- Testet i simulation, ikke spillet i hånden.
+
 ## Sensible 0.106
 - Målmandens pareringer (afvisninger) flyver nu kun ca. 60-70 % så hurtigt væk som før, så bolden ikke længere skydes så langt væk. Gælder både pareringer på jorden og i luften.
 - Testet i simulation, ikke spillet i hånden.
