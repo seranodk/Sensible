@@ -2,6 +2,9 @@
 
 Versionsregel: `Sensible 0.x.x` – større rettelser/funktioner løfter første x, mindre rettelser løfter andet x.
 
+## Sensible 0.111
+- Løbebanen rundt om banen er fjernet. Der er nu græs bag målene og langs siderne på alle stadioner.
+
 ## Sensible 0.110
 - Tilskuerne er små mennesker med forskelligt hår, hud og tøj. De rejser sig med armene oppe og flag, når deres hold scorer. Udeholdets fans har eget afsnit.
 - Tribuner med trin, sæder, nedgange, lysbånd og ståltag på alle stadioner.
