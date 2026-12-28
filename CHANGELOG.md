@@ -2,6 +2,14 @@
 
 Versionsregel: `Sensible 0.x.x` – større rettelser/funktioner løfter første x, mindre rettelser løfter andet x.
 
+## Sensible 0.113
+- Hakken er fjernet: 0.112 tegnede tribuner om igen og igen under kampen. Nu tegnes alt, mens holdene præsenteres, og intet tegnes om under spillet. Introen venter højst få sekunder, hvis stadion ikke er klar.
+- Aftenlyset regnes ud én gang pr. kamp i stedet for ved hvert billede.
+- Resultattavle, bold, spillerfigurer og skygger genbruges i højere grad.
+- Hvis telefonen ikke kan følge med, sænkes opløsningen automatisk et trin ad gangen.
+- Tilføj ?fps til adressen for at se billeder i sekundet, antal hak og opløsning.
+- Parkens tribuner er gjort dybere.
+
 ## Sensible 0.112
 - Færre hak ved opgivning og scoringer: tribunerne tegnes i små bidder på forhånd, jubel gøres klar, mens et hold angriber, og spillere uden for billedet tegnes ikke.
 - Trøjer sammenlignes nu på både farve og mønster (striber, ærmer). Alle 42.650 mulige kampe er kontrolleret. Udeholdet skifter først, derefter hjemmeholdet. I nødstilfælde bruges en ensfarvet reservetrøje.
