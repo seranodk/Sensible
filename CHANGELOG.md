@@ -2,6 +2,11 @@
 
 Versionsregel: `Sensible 0.x.x` – større rettelser/funktioner løfter første x, mindre rettelser løfter andet x.
 
+## Sensible 0.109
+- Græsset er tegnet helt om: fine strå og tuer i telefonens opløsning, naturlige grønne nuancer, blødere klippestriber og kridtstreger, der ligner maling på græs. Kanten uden for banen har samme græs.
+- Udseende (frisure, hårfarve, hudfarve og skæg) til Champions League-holdene og de 74 landshold. Samme spiller ser ens ud på klub og landshold. Cirka 180 mindre kendte spillere har fået et neutralt udseende, der passer til resten af holdet. Sabah mangler, fordi holdet ikke har en trup i spillet.
+- Testet i simulation og i en browser i telefonstørrelse, ikke spillet i hånden på en telefon.
+
 ## Sensible 0.108
 - Helt nye spillerfigurer med rigtige led: nyt løb uden hop, skud med tilsving og eftersving, aflevering med indersiden, trøje uden på shortsene, trøjemønstre og seks forskellige fodboldstøvler.
 - Ansigter og hår i 3D. Alle 220 startspillere i Premier League har egen frisure, hårfarve, hudfarve og skæg. Øvrige hold får tilfældigt udseende.

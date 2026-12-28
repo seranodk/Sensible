@@ -42,7 +42,7 @@ fig=src('figur.js')
 mod="// --- Figurer, ansigter og stadionlys (0.108) ---\nconst FIG=(()=>{\n"+h+u+k+l+fig+"\nreturn{tegn,stadionlys,varm,nyRamme,ST}})();\n"
 # --- fjern gamle tegnefunktioner ---
 L=s.split('\n');out=[];skip=False
-dead=('function drawP3(','function drawPold(','function drawPold2(','function drawDive(','function gkGloves(','function drawNight(','function drawP(')
+dead=('function drawP3(','function drawPold(','function drawPold2(','function drawDive(','function gkGloves(','function drawNight(','function drawP(','function mkTurf(')
 for ln in L:
     if ln.startswith(dead):skip=True;continue
     if skip and ln.startswith(' '):continue
@@ -54,6 +54,11 @@ s=one(s,"const TWR=[[",mod+"const TWR=[[")
 i=s.index("const TWR=[[");j=s.index("\n",i);s=s[:i]+s[j+1:]
 s=one(s," if(NIGHT){const lp="," if(0){const lp=")
 s=one(s,"by=b.y-4.6-b.z*1.1,R=5.3","by=b.y-4.6-b.z*1.1-(b.owner&&b.owner.gk?7:b.owner&&b.owner.th?9:0),R=5.3")
-s=s.replace("Sensible 0.107","Sensible 0.108")
+gr=re.sub(r'^\s*//.*\n','',src('graes.js'),flags=re.M)
+s=one(s,"let TURF=null;","let TURF=null;\n"+gr.rstrip())
+s=one(s,"g.drawImage(TURF||(TURF=mkTurf()),0,T,W,LEN)","g.drawImage(TURF||(TURF=mkTurf()),-GKANT,T-GKANT,W+2*GKANT,LEN+2*GKANT)")
+i=s.index(" g.strokeStyle='#fff';g.lineWidth=3;g.strokeRect(3,T,W-6,LEN)");j=s.index(" benches();net(T,-1)",i);s=s[:i]+s[j:]
+s=one(s,"g.beginPath();g.arc(x,y,14,a*Math.PI,(a+.5)*Math.PI);g.stroke();g.fillStyle='#ffe600'","g.fillStyle='#ffe600'")
+s=s.replace("Sensible 0.107","Sensible 0.109")
 open('/home/claude/sensible/index.html','w',encoding='utf-8').write(s)
 print(len(s), 'TWR' in s)
