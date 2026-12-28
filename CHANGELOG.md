@@ -2,6 +2,13 @@
 
 Versionsregel: `Sensible 0.x.x` – større rettelser/funktioner løfter første x, mindre rettelser løfter andet x.
 
+## Sensible 0.112
+- Færre hak ved opgivning og scoringer: tribunerne tegnes i små bidder på forhånd, jubel gøres klar, mens et hold angriber, og spillere uden for billedet tegnes ikke.
+- Trøjer sammenlignes nu på både farve og mønster (striber, ærmer). Alle 42.650 mulige kampe er kontrolleret. Udeholdet skifter først, derefter hjemmeholdet. I nødstilfælde bruges en ensfarvet reservetrøje.
+- Målmænd og dommer får farver, der skiller sig ud fra begge hold.
+- Superligaens 12 hold har fået deres egne stadions med navn, form, tag, sædefarver, stemningsafsnit, omgivelser og udeafsnit med hegn og vagter.
+- Dobbelt så dybe tribuner og et kamera, der viser mere af dem, på alle stadions.
+
 ## Sensible 0.111
 - Løbebanen rundt om banen er fjernet. Der er nu græs bag målene og langs siderne på alle stadioner.
 
