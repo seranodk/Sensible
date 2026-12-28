@@ -2,6 +2,19 @@
 
 Versionsregel: `Sensible 0.x.x` – større rettelser/funktioner løfter første x, mindre rettelser løfter andet x.
 
+## Sensible 0.110
+- Tilskuerne er små mennesker med forskelligt hår, hud og tøj. De rejser sig med armene oppe og flag, når deres hold scorer. Udeholdets fans har eget afsnit.
+- Tribuner med trin, sæder, nedgange, lysbånd og ståltag på alle stadioner.
+- Runde målstolper og finmasket net, der stadig buler ud ved mål.
+- LED-bander med hjemmeholdets slogans, der skifter. Banderne er rykket væk fra banen, især bag målene, så de ikke længere ligger oven i målet.
+- Klassisk sort/hvid 3D-bold, der ruller i den retning, den bevæger sig.
+- Trænere, der gestikulerer, og to linjedommere med flag. Nye udskiftningsbænke.
+- Sollys om dagen i godt vejr med lys skygge fra taget og lange, svage spillerskygger.
+- Ny resultattavle i tv-stil. Målscorerne vises en stund efter hvert mål.
+- Smallere skuldre på spillerne og kortere klippet græs.
+- Bolden standses først ved de nye bander, når den er ude. Ellers ingen ændring i styring, fysik eller sværhedsgrad.
+- Testet i simulation og i en browser i telefonstørrelse, ikke spillet i hånden på en telefon.
+
 ## Sensible 0.109
 - Græsset er tegnet helt om: fine strå og tuer i telefonens opløsning, naturlige grønne nuancer, blødere klippestriber og kridtstreger, der ligner maling på græs. Kanten uden for banen har samme græs.
 - Udseende (frisure, hårfarve, hudfarve og skæg) til Champions League-holdene og de 74 landshold. Samme spiller ser ens ud på klub og landshold. Cirka 180 mindre kendte spillere har fået et neutralt udseende, der passer til resten af holdet. Sabah mangler, fordi holdet ikke har en trup i spillet.
