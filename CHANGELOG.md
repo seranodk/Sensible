@@ -2,6 +2,15 @@
 
 Versionsregel: `Sensible 0.x.x` – større rettelser/funktioner løfter første x, mindre rettelser løfter andet x.
 
+## Sensible 0.108
+- Helt nye spillerfigurer med rigtige led: nyt løb uden hop, skud med tilsving og eftersving, aflevering med indersiden, trøje uden på shortsene, trøjemønstre og seks forskellige fodboldstøvler.
+- Ansigter og hår i 3D. Alle 220 startspillere i Premier League har egen frisure, hårfarve, hudfarve og skæg. Øvrige hold får tilfældigt udseende.
+- Målmand (klar, løb, greb, kast), dommer (fløjte), glidende tackling, fald, hovedstød og indkast er tegnet om i samme stil.
+- Fem forskellige jubelscener for målscoreren, og holdkammeraterne blander.
+- Aftenkamp: lyset følger det enkelte Premier League-stadion (lamper langs tagkanten, stakke på taget, klynger under taget eller fire master).
+- Hoveder beregnes i en baggrundstråd, og færdige figurer gemmes og genbruges, så spillet kan følge med på mobil. Ingen ændring i styring, fysik eller sværhedsgrad.
+- Testet i simulation og i en browser i telefonstørrelse, ikke spillet i hånden på en telefon.
+
 ## Sensible 0.107
 - Hårde skud har et tyndt, blødt lysspor efter bolden i stedet for prikker. Afleveringer og løse bolde har stadig de små prikker.
 - Nettet buler ud, dér hvor bolden rammer, og svinger på plads igen. Jo hårdere skud, jo større bule.
