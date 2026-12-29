@@ -2,6 +2,15 @@
 
 Versionsregel: `Sensible 0.x.x` – større rettelser/funktioner løfter første x, mindre rettelser løfter andet x.
 
+## Sensible 0.118
+- Afleveringer: rammer medspillerens løb, har en jævn fart hele vejen og går langs jorden. Er linjen spærret, går bolden fladt forbi modstanderen. Et løft sker sjældent og når højst omkring hoftehøjde.
+- PASS med målmanden (også ved målspark) er nu en flad aflevering til en fri medspiller. SKYD giver stadig det lange udspark.
+- Skud: hold SKYD for mere kraft (0,1-0,5 sekund). Rød kraft giver risiko for at skyde over. Pres og dårlig balance gør skud og afleveringer mindre præcise.
+- Målmanden griber rigtigt: lave bolde samles op fra jorden, bolde i brysthøjde tages ind til kroppen, høje bolde plukkes ned, og ved et kast lander han med bolden i hænderne og rejser sig med den. Hænderne er klar, før bolden når frem, og lave skud giver et lavt kast.
+- Computerens målmand vender ikke længere ryggen til banen, når han har bolden.
+- Indlæsning: alt tungt laves bag holdopstillingen med en bjælke, der viser hvor langt den er. Derefter kører luftbillede og zoom uden tungt arbejde imens.
+- Zoomet ned på banen er længere, blødere og følger skærmens egen billedhastighed.
+
 ## Sensible 0.117
 - Emirates er bygget om til en rund skål: alle tilskuerrækker, ringe, loger, gange og hegn buer hele vejen rundt, også i hjørnerne, og den øvre ring er lavere i hjørnerne end midt på siderne.
 - Samme runde skål på Etihad, Tottenham, Brighton, Parc des Princes, Camp Nou, Allianz, Metropolitano, Leipzig, Sporting, La Cartuja, Stuttgart, Porto, Galatasaray og De Kuip.
