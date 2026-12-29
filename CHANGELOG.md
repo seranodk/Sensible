@@ -2,6 +2,12 @@
 
 Versionsregel: `Sensible 0.x.x` – større rettelser/funktioner løfter første x, mindre rettelser løfter andet x.
 
+## Sensible 0.117
+- Emirates er bygget om til en rund skål: alle tilskuerrækker, ringe, loger, gange og hegn buer hele vejen rundt, også i hjørnerne, og den øvre ring er lavere i hjørnerne end midt på siderne.
+- Samme runde skål på Etihad, Tottenham, Brighton, Parc des Princes, Camp Nou, Allianz, Metropolitano, Leipzig, Sporting, La Cartuja, Stuttgart, Porto, Galatasaray og De Kuip.
+- Coventry, Hull, Lille og Slavia Praha har fået runde hjørner i selve tribunen.
+- Jubelbilleder tegner kun de synlige pladser, og pladserne regnes kun ud én gang pr. kamp.
+
 ## Sensible 0.116
 - Stadio Diego Armando Maradona og Stadio Olimpico er nu ægte ovale: løbebane, tilskuerrækker, tag, lamper og hegn følger samme oval. Løbebanen er rykket længere ud, og der er spring- og kastefelter bag målene.
 - Tagene går længere bagud på næsten alle stadions, så de er omkring dobbelt så dybe som før. Siddepladserne er de samme.
