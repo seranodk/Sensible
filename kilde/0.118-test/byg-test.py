@@ -4,7 +4,7 @@ h=open(sys.argv[1]).read()
 def one(a,b,n=1):
     global h
     assert h.count(a)==n,(h.count(a),a[:120]);h=h.replace(a,b)
-one('Sensible 0.117','Sensible 0.118 test',2)
+one('Sensible 0.117','Sensible 0.118 test 2',2)
 # --- fælles ---
 one("function kick(p,dx,dy,sp,vz){","""// NYT=1: ny følelse, 0: som i 0.117
 let NYT=1,NYB=0;
@@ -18,7 +18,11 @@ let VA9=5.7,LD9=.6,TL9=1;const grs9=()=>.085*(WX==1?.8:WX==2?1.3:1),vaeg9=d=>Mat
 const tid9=(d,v)=>{const a=grs9(),q=v*v-2*a*Math.max(0,d-12.5);return q<=0?v/a:(v-Math.sqrt(q))/a};
 // mødepunkt: hvor er modtageren, når bolden kommer
 function moed9(p,q){let x=q.x,y=q.y,t=0,v=0;for(let i=0;i<6;i++){const d=Math.hypot(x-p.x,y-p.y);v=vaeg9(d);t=Math.min(52,tid9(d,v));x=clamp(q.x+q.vx*t*LD9,16,W-16);y=clamp(q.y+q.vy*t*LD9,T+12,B-12)}return{x,y,t,v}}
-function nyPass(p,q){const d=dist(p,q);if(chipPass(p,q,d))return;const m=moed9(p,q),hum=p===ctl||p===ctl2;let dx=m.x-p.x,dy=m.y-p.y;const l=Math.hypot(dx,dy)||1,pr=pres9(p),ba=bal9(p,dx/l,dy/l);
+// hvor tæt på boldens linje står den nærmeste modstander (kun dem, der kan nå den)
+function fri9(p,x,y){const rx=x-p.x,ry=y-p.y,d=Math.hypot(rx,ry)||1,ux=rx/d,uy=ry/d;let mi=99,mt=0;for(const o of P){if(o.t==p.t||o.gk)continue;const px=o.x-p.x,py=o.y-p.y,t=px*ux+py*uy;if(t<16||t>d-14)continue;const s=Math.abs(px*uy-py*ux);if(s<mi){mi=s;mt=t/d}}return[mi,mt]}
+function nyPass(p,q){const d=dist(p,q);const m=moed9(p,q);
+ const f=fri9(p,m.x,m.y);if(f[0]<15){const L=Math.hypot(m.x-p.x,m.y-p.y)||1,nx=-(m.y-p.y)/L,ny=(m.x-p.x)/L;let bs=f[0]-4,bd=null;for(const s of[8,-8,16,-16,24,-24,32,-32]){if(Math.abs(s)>L*.16+4)continue;const x=clamp(m.x+nx*s,16,W-16),y=clamp(m.y+ny*s,T+12,B-12),k=Math.min(16,fri9(p,x,y)[0])-Math.abs(s)*.16;if(k>bs){bs=k;bd=[x,y]}}if(bd){m.x=bd[0];m.y=bd[1]}}
+ const hum=p===ctl||p===ctl2;let dx=m.x-p.x,dy=m.y-p.y;const l=Math.hypot(dx,dy)||1,pr=pres9(p),ba=bal9(p,dx/l,dy/l);
  let s=(.3+1.9*pr+1.4*ba)*pe(p);if(p.t&&!TWO)s+=(.4+.7*pr)*pe(p);const e=clamp(gaus()*s,-13,13)*Math.PI/180;[dx,dy]=drej9(dx,dy,e);const v=m.v*(1+gaus()*(.008+.03*pr*pe(p)));
  NYB=1;kick(p,dx,dy,v,0);NYB=0;ball.hard=false;ball.isPass=1;ball.tgt=q;ball.tgtT=140;ball.ptg=q;ball.mp={x:m.x,y:m.y,end:S.cf+m.t,sid:ball.sid}}
 // modtageren løber videre til mødepunktet i stedet for at vende om mod bolden
