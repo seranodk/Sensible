@@ -2,6 +2,12 @@
 
 Versionsregel: `Sensible 0.x.x` – større rettelser/funktioner løfter første x, mindre rettelser løfter andet x.
 
+## Sensible 0.116
+- Stadio Diego Armando Maradona og Stadio Olimpico er nu ægte ovale: løbebane, tilskuerrækker, tag, lamper og hegn følger samme oval. Løbebanen er rykket længere ud, og der er spring- og kastefelter bag målene.
+- Tagene går længere bagud på næsten alle stadions, så de er omkring dobbelt så dybe som før. Siddepladserne er de samme.
+- Kameraet zoomer lidt mere ud ved sidelinjen på de største stadions, så taget kan ses.
+- Omgivelserne i billedet fra luften dækker et større område.
+
 ## Sensible 0.115
 - Alle 35 stadions fra 0.114 er tegnet større efter antal pladser. De største har nu op til dobbelt så dybe tribuner.
 - Kameraet viser tribunerne helt ud: tæt på side- og mållinje zoomes der blødt lidt ud på de store stadions.
