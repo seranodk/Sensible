@@ -2,6 +2,14 @@
 
 Versionsregel: `Sensible 0.x.x` – større rettelser/funktioner løfter første x, mindre rettelser løfter andet x.
 
+## Sensible 0.120
+- Holdopstillingen fylder hele skærmen, til stadion er klar. Spillerne kommer ind én efter én, og derefter toner hele stadion frem på én gang.
+- Stadion og græs tegnes i 2-3 baggrundstråde, så skærmen ikke skal vente på dem. Kan telefonen ikke det, tegnes der som før i små bidder.
+- Jubelbillederne af publikum tegnes færdigt i baggrunden, efter kampen er gået i gang.
+- Hurtig kamp og næste sæsonkamp tegnes også i forvejen, mens man er i menuen.
+- Tilskuerne lægges ind som pixels i ét hug i stedet for tusindvis af små billedkopier.
+- Vejen fra holdopstilling til kickoff er kortere, og PAUSE vises først, når banen er fremme.
+
 ## Sensible 0.119
 - Stadion begynder at blive tegnet allerede i menuen, så snart holdene er valgt, så mere er klar, når kampen startes.
 - Bag holdopstillingen toner banen frem først og derefter hele stadion på én gang, når det er tegnet færdigt. Før var baggrunden mørk, til alt var klar.
