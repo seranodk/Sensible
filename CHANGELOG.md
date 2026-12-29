@@ -2,6 +2,11 @@
 
 Versionsregel: `Sensible 0.x.x` – større rettelser/funktioner løfter første x, mindre rettelser løfter andet x.
 
+## Sensible 0.119
+- Stadion begynder at blive tegnet allerede i menuen, så snart holdene er valgt, så mere er klar, når kampen startes.
+- Bag holdopstillingen toner banen frem først og derefter hele stadion på én gang, når det er tegnet færdigt. Før var baggrunden mørk, til alt var klar.
+- Spillerne toner blødt ind på banen i stedet for at dukke op.
+
 ## Sensible 0.118
 - Afleveringer: rammer medspillerens løb, har en jævn fart hele vejen og går langs jorden. Er linjen spærret, går bolden fladt forbi modstanderen. Et løft sker sjældent og når højst omkring hoftehøjde.
 - PASS med målmanden (også ved målspark) er nu en flad aflevering til en fri medspiller. SKYD giver stadig det lange udspark.
