@@ -2,6 +2,13 @@
 
 Versionsregel: `Sensible 0.x.x` – større rettelser/funktioner løfter første x, mindre rettelser løfter andet x.
 
+## Sensible 0.114
+- Alle 20 Premier League-stadions er tegnet hver for sig: form, tribunedybde, ringe, tag, sædefarver, stemningsafsnit med banner, udeafsnit og omgivelser. Blandt andet pavillonen og Themsen ved Craven Cottage, havnen ved Evertons nye stadion, jernbanen ved Old Trafford, byggepladsen på Villa Park og den gyldne hane i Tottenham.
+- De 15 stærkeste øvrige Champions League-klubber har fået deres eget stadion: PSG, Barcelona, Bayern München, Real Madrid, Inter, Napoli, Atlético Madrid, Dortmund, Leipzig, Sporting, Villarreal, Roma, Betis, Stuttgart og Porto.
+- Udeholdets fans kan nu sidde i kun den nedre eller øvre ring, og deres banner følger med.
+- Kameraet viser vandet eller jernbanen ved de stadions, der har det.
+- Hold uden eget stadion spiller nu på neutrale stadions i stedet for tilfældige kendte.
+
 ## Sensible 0.113
 - Hakken er fjernet: 0.112 tegnede tribuner om igen og igen under kampen. Nu tegnes alt, mens holdene præsenteres, og intet tegnes om under spillet. Introen venter højst få sekunder, hvis stadion ikke er klar.
 - Aftenlyset regnes ud én gang pr. kamp i stedet for ved hvert billede.
