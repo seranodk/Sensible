@@ -2,6 +2,15 @@
 
 Versionsregel: `Sensible 0.x.x` – større rettelser/funktioner løfter første x, mindre rettelser løfter andet x.
 
+## Sensible 0.115
+- Alle 35 stadions fra 0.114 er tegnet større efter antal pladser. De største har nu op til dobbelt så dybe tribuner.
+- Kameraet viser tribunerne helt ud: tæt på side- og mållinje zoomes der blødt lidt ud på de store stadions.
+- Introen viser hele stadion fra luften med navn og antal pladser, før der zoomes ned på banen.
+- Flere kendetegn: ovale skåle, glastage, sejldug, metaltage, store dragere, storskærme, stadionnavn på taget, bogstaver i sæderne, forplads med publikum, floder og havn i fuld bredde.
+- Løbebane om banen på Stadio Diego Armando Maradona og Stadio Olimpico, med oval forkant på tribunen.
+- Ti nye Champions League-stadions: Galatasaray, Feyenoord, PSV, Fenerbahçe, Club Brugge, Lens, Como, Lille, Slavia Praha og Bodø/Glimt.
+- Tribunerne gøres hurtigere klar, og jubelbilleder fylder mindre.
+
 ## Sensible 0.114
 - Alle 20 Premier League-stadions er tegnet hver for sig: form, tribunedybde, ringe, tag, sædefarver, stemningsafsnit med banner, udeafsnit og omgivelser. Blandt andet pavillonen og Themsen ved Craven Cottage, havnen ved Evertons nye stadion, jernbanen ved Old Trafford, byggepladsen på Villa Park og den gyldne hane i Tottenham.
 - De 15 stærkeste øvrige Champions League-klubber har fået deres eget stadion: PSG, Barcelona, Bayern München, Real Madrid, Inter, Napoli, Atlético Madrid, Dortmund, Leipzig, Sporting, Villarreal, Roma, Betis, Stuttgart og Porto.
