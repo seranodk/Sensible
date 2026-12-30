@@ -2,6 +2,14 @@
 
 Versionsregel: `Sensible 0.x.x` – større rettelser/funktioner løfter første x, mindre rettelser løfter andet x.
 
+## Sensible 0.121
+- Holdopstillingen står på en helt blå baggrund i 3 sekunder. Den bliver stående, til stadion er helt færdigt, også hvis det tager længere tid.
+- Først forsvinder navnene, og derefter toner det blå over i det færdige stadion. Intet ufærdigt vises.
+- Når navnene er på plads, hjælper hovedtråden med at tegne, så de store stadions bliver hurtigere klar.
+- Joystick, PASS, SKYD og PAUSE er skjult under opstillingen. Joystick, PASS og SKYD kommer først frem, når der zoomes ned på banen.
+- Bjælken vises kun, hvis det tager over 3 sekunder.
+- Pausemenuen viser nederst, hvor hurtigt stadion blev klar.
+
 ## Sensible 0.120
 - Holdopstillingen fylder hele skærmen, til stadion er klar. Spillerne kommer ind én efter én, og derefter toner hele stadion frem på én gang.
 - Stadion og græs tegnes i 2-3 baggrundstråde, så skærmen ikke skal vente på dem. Kan telefonen ikke det, tegnes der som før i små bidder.
