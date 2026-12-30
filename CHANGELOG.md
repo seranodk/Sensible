@@ -2,6 +2,14 @@
 
 Versionsregel: `Sensible 0.x.x` – større rettelser/funktioner løfter første x, mindre rettelser løfter andet x.
 
+## Sensible 0.128
+
+- Startopstillinger for alle 20 Premier League-hold efter 18. spillerunde (29.-30. december 2026)
+- Udeafsnittet hænger sammen om hjørnet (Old Trafford), og kontrolvagter står ikke længere midt i det (Hull)
+- Folk uden for stadion går kun på fortovet, ikke på hustagene
+- Udeflag følger den rigtige etage (Newcastle)
+- Tilskuerne bærer klubbens egne farver (Coventry, Crystal Palace, Newcastle)
+
 ## Sensible 0.127
 - Rettet: en kamp kunne gå i stå på holdopstillingen, når hjemmebanen var den samme som det stadion, menuen var ved at forberede (fx Arsenal ved første kamp). Fejlen kunne ske fra 0.124.
 
