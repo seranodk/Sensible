@@ -2,6 +2,9 @@
 
 Versionsregel: `Sensible 0.x.x` – større rettelser/funktioner løfter første x, mindre rettelser løfter andet x.
 
+## Sensible 0.126
+- 93 trøjer til de 31 Champions League-hold uden for Premier League er tegnet forfra: hjemme, ude og tredje med egne mønstre.
+
 ## Sensible 0.125
 - De tre skygger, der lignede streger på forsiden af alle trøjer, er fjernet.
 - Alle 60 trøjer i Premier League er tegnet forfra med egne mønstre: hjemme, ude og tredje.
