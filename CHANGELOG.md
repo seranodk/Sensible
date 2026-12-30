@@ -2,6 +2,14 @@
 
 Versionsregel: `Sensible 0.x.x` – større rettelser/funktioner løfter første x, mindre rettelser løfter andet x.
 
+## Sensible 0.124
+- Ny lys menu: Hurtig kamp, Sæson, Turnering, Indstillinger og Styring. Venskabskamp og P1 mod P2 er samlet i Hurtig kamp.
+- Ny holdvælger: hjemme og ude side om side, liga øverst og hold under. Tilfældige hold, byt side og seneste valg huskes.
+- Trøjevælger på hvert hold: hjemme, ude og tredje. Ligner trøjerne hinanden, skifter det andet hold selv.
+- Trøjer tegnet efter 2026/27: krave, ærmekanter, skuldre, sider og mønstre, både i menuen og på spillerne. Danske klubber undtagen FCK, AGF, Lyngby og Brøndby er bedste bud.
+- Turnering: Champions League og landshold. 36 hold, 8 kampe i ligafasen, playoff og slutspil. Uafgjort i slutspillet: næste mål vinder.
+- I sæson og turnering beholder hjemmeholdet sin hjemmetrøje, og udeholdet skifter.
+
 ## Sensible 0.123
 - Driblinger: foden skubber bolden frem, den triller lidt og hentes igen. I en vending føres bolden rundt om spilleren.
 - Modtagelse: spilleren sætter foden frem og dæmper bolden. Høje bolde kan tages ned med lår eller bryst, når der er plads.
