@@ -2,6 +2,11 @@
 
 Versionsregel: `Sensible 0.x.x` – større rettelser/funktioner løfter første x, mindre rettelser løfter andet x.
 
+## Sensible 0.125
+- De tre skygger, der lignede streger på forsiden af alle trøjer, er fjernet.
+- Alle 60 trøjer i Premier League er tegnet forfra med egne mønstre: hjemme, ude og tredje.
+- Rettede farver på tredjetrøjer for bl.a. Chelsea, Everton, Hull, Ipswich, Leeds, Liverpool, Manchester City, Nottingham Forest og Sunderland.
+
 ## Sensible 0.124
 - Ny lys menu: Hurtig kamp, Sæson, Turnering, Indstillinger og Styring. Venskabskamp og P1 mod P2 er samlet i Hurtig kamp.
 - Ny holdvælger: hjemme og ude side om side, liga øverst og hold under. Tilfældige hold, byt side og seneste valg huskes.
