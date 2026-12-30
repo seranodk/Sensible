@@ -2,6 +2,9 @@
 
 Versionsregel: `Sensible 0.x.x` – større rettelser/funktioner løfter første x, mindre rettelser løfter andet x.
 
+## Sensible 0.122
+- Efter mål og ved anden halvleg er kameraet på midten af banen efter et halvt sekund. Spillet går først i gang bagefter, også når computeren giver op.
+
 ## Sensible 0.121
 - Holdopstillingen står på en helt blå baggrund i 3 sekunder. Den bliver stående, til stadion er helt færdigt, også hvis det tager længere tid.
 - Først forsvinder navnene, og derefter toner det blå over i det færdige stadion. Intet ufærdigt vises.
