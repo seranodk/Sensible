@@ -2,6 +2,12 @@
 
 Versionsregel: `Sensible 0.x.x` – større rettelser/funktioner løfter første x, mindre rettelser løfter andet x.
 
+## Sensible 0.123
+- Driblinger: foden skubber bolden frem, den triller lidt og hentes igen. I en vending føres bolden rundt om spilleren.
+- Modtagelse: spilleren sætter foden frem og dæmper bolden. Høje bolde kan tages ned med lår eller bryst, når der er plads.
+- Vendinger og opbremsning: kroppen læner sig med, foden sættes i ved skarpe vendinger og stop, og spilleren drejer rundt i stedet for at skifte retning i ét hop.
+- Målmanden er bedre på skud lige på ham: cirka 1 % går ind mod 10-15 % før, og han griber flere af dem. Skud ud mod hjørnerne er uændrede.
+
 ## Sensible 0.122
 - Efter mål og ved anden halvleg er kameraet på midten af banen efter et halvt sekund. Spillet går først i gang bagefter, også når computeren giver op.
 
