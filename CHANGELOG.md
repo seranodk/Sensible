@@ -2,6 +2,9 @@
 
 Versionsregel: `Sensible 0.x.x` – større rettelser/funktioner løfter første x, mindre rettelser løfter andet x.
 
+## Sensible 0.127
+- Rettet: en kamp kunne gå i stå på holdopstillingen, når hjemmebanen var den samme som det stadion, menuen var ved at forberede (fx Arsenal ved første kamp). Fejlen kunne ske fra 0.124.
+
 ## Sensible 0.126
 - 93 trøjer til de 31 Champions League-hold uden for Premier League er tegnet forfra: hjemme, ude og tredje med egne mønstre.
 
