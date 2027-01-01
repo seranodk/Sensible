@@ -2,6 +2,12 @@
 
 Versionsregel: `Sensible 0.x.x` – større rettelser/funktioner løfter første x, mindre rettelser løfter andet x.
 
+## Sensible 0.135
+
+- Scoretavlen ligner tv-grafik, og hver turnering har sin egen: Premier League i lilla med målene på trøjens farve, Champions League i mørkeblå, og egne udgaver til La Liga, Bundesligaen, Superligaen og landshold
+- Når der scores, fejer klubbens farver hen over tavlen med holdets navn
+- Målskiltet følger samme stil som tavlen
+
 ## Sensible 0.134
 
 - Tydeligt målskilt: målscorerens navn og minut på en baggrund i klubbens farve, og stillingen under
