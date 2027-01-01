@@ -2,6 +2,10 @@
 
 Versionsregel: `Sensible 0.x.x` – større rettelser/funktioner løfter første x, mindre rettelser løfter andet x.
 
+## Sensible 0.137
+
+- Scoretavlerne har nu hver deres opbygning som i tv: Premier League med holdnavne på trøjens farve, savtakket kant og lilla midte, La Liga stablet i to rækker, Bundesligaen med to felter i klubbernes farver og uret under
+
 ## Sensible 0.136
 
 - Flere frispark: computerens spillere glidetackler og skubber, mest når du er på vej mod mål
