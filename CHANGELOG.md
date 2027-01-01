@@ -2,6 +2,16 @@
 
 Versionsregel: `Sensible 0.x.x` – større rettelser/funktioner løfter første x, mindre rettelser løfter andet x.
 
+## Sensible 0.136
+
+- Flere frispark: computerens spillere glidetackler og skubber, mest når du er på vej mod mål
+- Computerens målmand er bedre
+- Flere hjørnespark: redninger og blokeringer går oftere over baglinjen
+- Pause og slutresultat i tv-stil med skud, skud på mål, boldbesiddelse, redninger, hjørnespark og frispark
+- Nye skilte til frispark, straffespark, hjørnespark og forlænget spilletid
+- Skru-vælgeren ved frispark ligger ikke længere under PASS-knappen
+- Knapper og styrepind vises kun, mens der spilles
+
 ## Sensible 0.135
 
 - Scoretavlen ligner tv-grafik, og hver turnering har sin egen: Premier League i lilla med målene på trøjens farve, Champions League i mørkeblå, og egne udgaver til La Liga, Bundesligaen, Superligaen og landshold
