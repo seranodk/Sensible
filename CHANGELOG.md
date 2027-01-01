@@ -2,6 +2,13 @@
 
 Versionsregel: `Sensible 0.x.x` – større rettelser/funktioner løfter første x, mindre rettelser løfter andet x.
 
+## Sensible 0.139
+
+- Udspark med styrkemåler: hold SKYD, når din målmand har bolden. Måleren viser længden i meter, og en gul linje viser, hvor bolden lander. Kort tryk giver et middel udspark
+- Kameraet viser mere af banen foran målmanden
+- To pile til at skrue frispark til venstre eller højre
+- Skudknappen er låst i godt et sekund efter frispark og straffe, og kort ved hjørnespark, så man ikke skyder ved en fejl
+
 ## Sensible 0.138
 
 - Længere boldbesiddelser: du får et halvt sekunds ro efter en modtagelse, én medspiller kommer altid bolden i møde, og kun én mand presser, mens den næste dækker rummet
