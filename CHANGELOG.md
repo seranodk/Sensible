@@ -2,6 +2,12 @@
 
 Versionsregel: `Sensible 0.x.x` – større rettelser/funktioner løfter første x, mindre rettelser løfter andet x.
 
+## Sensible 0.132
+
+- Almindelig jubel i stedet for de store scener: knæglid, løb med armene ude, hop med knytnæven, hånd til øret og peger mod himlen
+- Jublen varer 2,5 sekund igen
+- Mål-teksten midt på skærmen er væk. Kun målscorerens navn og minut står småt øverst
+
 ## Sensible 0.131
 
 - Fem jubelscener for hele holdet: knæglid, menneskebunke, flyvere på række, robåden og målscoreren kastet i luften. Alle fem vises, før en gentages
