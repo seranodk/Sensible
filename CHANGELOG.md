@@ -2,6 +2,12 @@
 
 Versionsregel: `Sensible 0.x.x` – større rettelser/funktioner løfter første x, mindre rettelser løfter andet x.
 
+## Sensible 0.131
+
+- Fem jubelscener for hele holdet: knæglid, menneskebunke, flyvere på række, robåden og målscoreren kastet i luften. Alle fem vises, før en gentages
+- Kameraet zoomer ind på jublen, og mål-teksten flytter op, så den ikke dækker
+- SKYD eller PASS springer jublen over
+
 ## Sensible 0.130
 
 - Farligere modstander: computeren spiller stikninger, finder frie mænd foran mål, løber hurtigere med bolden og afslutter mere
