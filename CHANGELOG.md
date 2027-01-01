@@ -2,6 +2,10 @@
 
 Versionsregel: `Sensible 0.x.x` – større rettelser/funktioner løfter første x, mindre rettelser løfter andet x.
 
+## Sensible 0.134
+
+- Tydeligt målskilt: målscorerens navn og minut på en baggrund i klubbens farve, og stillingen under
+
 ## Sensible 0.133
 
 - Målmanden holder bolden dér, hvor han griber den, mens han ligger ned. Først når han rejser sig, tager han den ind til kroppen og sparker den afsted
