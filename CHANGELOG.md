@@ -2,6 +2,11 @@
 
 Versionsregel: `Sensible 0.x.x` – større rettelser/funktioner løfter første x, mindre rettelser løfter andet x.
 
+## Sensible 0.133
+
+- Målmanden holder bolden dér, hvor han griber den, mens han ligger ned. Først når han rejser sig, tager han den ind til kroppen og sparker den afsted
+- Bolden hopper ikke længere mellem hænder og krop efter et kast, og armene passer til, hvor den blev grebet
+
 ## Sensible 0.132
 
 - Almindelig jubel i stedet for de store scener: knæglid, løb med armene ude, hop med knytnæven, hånd til øret og peger mod himlen
