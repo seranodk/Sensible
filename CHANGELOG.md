@@ -2,6 +2,15 @@
 
 Versionsregel: `Sensible 0.x.x` – større rettelser/funktioner løfter første x, mindre rettelser løfter andet x.
 
+## Sensible 0.129
+
+- PASS er altid en aflevering: et SKYD-tryk kort forinden kan ikke længere gøre den til et skud i høj bue
+- Skud og førstegangsspark langt fra mål holdes lave i stedet for at blive løftet hele vejen mod målet
+- Forsvarets hovedstød, lange bolde og målmandens udspark er lavere, og løftede afleveringer ruller kortere
+- Aflevering uden medspiller i retningen er kortere
+- Spillerne er 10 % større
+- Udeflag ligger ikke længere på taget i hjørnet (Old Trafford)
+
 ## Sensible 0.128
 
 - Startopstillinger for alle 20 Premier League-hold efter 18. spillerunde (29.-30. december 2026)
