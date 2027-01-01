@@ -2,6 +2,13 @@
 
 Versionsregel: `Sensible 0.x.x` – større rettelser/funktioner løfter første x, mindre rettelser løfter andet x.
 
+## Sensible 0.130
+
+- Farligere modstander: computeren spiller stikninger, finder frie mænd foran mål, løber hurtigere med bolden og afslutter mere
+- Medspillere løber i dybden bag forsvaret, når holdet har bolden (begge hold)
+- Stikning: hold PASS nede, og bolden lægges i rummet foran den løbende medspiller. En gul linje viser hvor. Kort tryk er en almindelig aflevering
+- Rettet: bolden kunne i sjældne tilfælde ligge død i feltet resten af kampen efter et målspark
+
 ## Sensible 0.129
 
 - PASS er altid en aflevering: et SKYD-tryk kort forinden kan ikke længere gøre den til et skud i høj bue
