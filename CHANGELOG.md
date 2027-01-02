@@ -2,6 +2,15 @@
 
 Versionsregel: `Sensible 0.x.x` – større rettelser/funktioner løfter første x, mindre rettelser løfter andet x.
 
+## Sensible 0.141
+
+- Bagkæden står på linje og rykker samlet op og ned. En forsvarer træder frem, når hans mand er tæt på bolden
+- Backerne trækker længere ind i banen
+- I feltet får hver modstander sin egen mand, der står mellem ham og målet
+- To angribere følger med ind på returbolde, når der skydes
+- Kendte spillere har fået tal for fart, skud, aflevering, forsvar og styrke, der passer til dem. Styrke tæller i nærkampe og tacklinger
+- Dommeren fløjter ikke til pause eller slut midt i et frispark, straffespark eller hjørne, eller mens et hold har bolden i modstanderens felt
+
 ## Sensible 0.140
 
 - Målmanden går ud mod en friløber og gør vinklen mindre, og han går i fødderne, hvis man kommer for tæt på. Han henter også løse bolde i feltet, når han er først
