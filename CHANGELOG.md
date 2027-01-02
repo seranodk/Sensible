@@ -2,6 +2,12 @@
 
 Versionsregel: `Sensible 0.x.x` – større rettelser/funktioner løfter første x, mindre rettelser løfter andet x.
 
+## Sensible 0.143
+
+- Stolpen giver et rigtigt tilbagespring, så der kan komme en returbold. Før mistede bolden det meste af farten
+- Målet og nettet ryster, når bolden rammer træværket, og kameraet giver et lille ryk. Det gule og hvide glimt er væk
+- Skytten tager sig til hovedet, et skilt viser STOLPEN eller OVERLIGGEREN, og træværk tæller med i statistikken
+
 ## Sensible 0.142
 
 - Computerens glidende tacklinger lykkes langt sjældnere og kommer med længere mellemrum. Driblestærke spillere slipper oftere fri
