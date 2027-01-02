@@ -2,6 +2,12 @@
 
 Versionsregel: `Sensible 0.x.x` – større rettelser/funktioner løfter første x, mindre rettelser løfter andet x.
 
+## Sensible 0.140
+
+- Målmanden går ud mod en friløber og gør vinklen mindre, og han går i fødderne, hvis man kommer for tæt på. Han henter også løse bolde i feltet, når han er først
+- Løse bolde tæt på din spiller tages lettere, især langsomme. Slipper du styrepinden, tager han selv det sidste skridt
+- Frispark skruer dobbelt så meget
+
 ## Sensible 0.139
 
 - Udspark med styrkemåler: hold SKYD, når din målmand har bolden. Måleren viser længden i meter, og en gul linje viser, hvor bolden lander. Kort tryk giver et middel udspark
