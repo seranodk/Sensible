@@ -2,6 +2,12 @@
 
 Versionsregel: `Sensible 0.x.x` – større rettelser/funktioner løfter første x, mindre rettelser løfter andet x.
 
+## Sensible 0.142
+
+- Computerens glidende tacklinger lykkes langt sjældnere og kommer med længere mellemrum. Driblestærke spillere slipper oftere fri
+- Computeren piller også sjældnere bolden stående
+- Computerens målmand reagerer lidt senere og redder 10-15 % færre skud
+
 ## Sensible 0.141
 
 - Bagkæden står på linje og rykker samlet op og ned. En forsvarer træder frem, når hans mand er tæt på bolden
